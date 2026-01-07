@@ -32,13 +32,7 @@ st.markdown(
     <style>
     .main {background-color: #0f172a; color: white;}
     h1, h2, h3 {color: #e5e7eb;}
-    .project-card {
-        background: #020617;
-        padding: 20px;
-        border-radius: 16px;
-        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-        transition: transform 0.3s ease;
-    }
+
     .project-card:hover {transform: translateY(-6px);}
     .tag {
         display: inline-block;
